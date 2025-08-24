@@ -1,0 +1,6 @@
+Get a Google Maps API key:
+Go to the Google Cloud Console (https://console.cloud.google.com/)
+Create a new project
+Enable the Maps JavaScript API
+Create an API key
+Replace "YOUR_GOOGLE_MAPS_API_KEY" in the LocationTracker component with your actual API key
